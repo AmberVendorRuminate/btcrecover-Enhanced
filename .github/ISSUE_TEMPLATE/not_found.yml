@@ -1,0 +1,47 @@
+name: Not found / false confidence
+description: A run finished without a hit, or detection claimed the wrong format
+title: "[Engine] "
+labels: ["critical"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Attach the report (`runs\<id>\report.txt`). Password: last 4 chars only. Never a seed.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: 0.18.1
+    validations:
+      required: true
+  - type: dropdown
+    id: wallet
+    attributes:
+      label: Wallet format detected
+      options: [Electrum, Bitcoin Core, MultiBit, BIP-38, Seed/BIP-39, Unknown]
+    validations:
+      required: true
+  - type: dropdown
+    id: kdf
+    attributes:
+      label: KDF shown by the wizard
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Target address (public)
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: memory
+    attributes:
+      label: What do you remember about the password?
+      description: Length, structure, known words, years — this is what makes a re-run cheaper.
