@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0a1113"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#1c2f33"/>
+  <rect width="960" height="42" rx="12" fill="#0f191c"/>
+  <rect y="30" width="960" height="12" fill="#0f191c"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#7d9a9e" font-size="13">Found — report</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#0f191c" stroke="#1c2f33"/>
+  <rect x="48" y="86" width="864" height="112" rx="9" fill="#0d2a26" stroke="#1d6b5e"/>
+  <text x="68" y="118" fill="#5eead4" font-size="11" font-weight="700" letter-spacing="1.2">RECOVERED</text>
+  <text x="68" y="152" fill="#eafffb" font-family="Consolas, monospace" font-size="24" font-weight="700">Summ3r2024!</text>
+  <text x="68" y="180" fill="#8fc4bc" font-size="11.5">2 1 218 400 tested · 14 min 20 s · rule pass 3 · wallet opens, balance visible</text>
+  <rect x="700" y="132" width="96" height="30" rx="7" fill="#12333a" stroke="#1f5b60"/>
+  <text x="722" y="152" fill="#a7f3ea" font-size="11.5">Copy</text>
+  <rect x="806" y="132" width="86" height="30" rx="7" fill="#2dd4bf"/>
+  <text x="824" y="152" fill="#04201d" font-size="11.5" font-weight="700">Open file</text>
+  <text x="48" y="228" fill="#eafffb" font-size="16" font-weight="700">What to do now</text>
+  <g font-size="12">
+    <rect x="48" y="244" width="864" height="52" rx="8" fill="#0c1618" stroke="#1c2f33"/>
+    <text x="66" y="266" fill="#eafffb" font-weight="600">1. Open the wallet in its own application</text>
+    <text x="66" y="284" fill="#7d9a9e" font-size="11">Electrum here — validate the balance before moving anything</text>
+    <rect x="48" y="304" width="864" height="52" rx="8" fill="#0c1618" stroke="#1c2f33"/>
+    <text x="66" y="326" fill="#eafffb" font-weight="600">2. Move funds to a fresh wallet</text>
+    <text x="66" y="344" fill="#7d9a9e" font-size="11">The recovered password is now public knowledge — rotate it</text>
+    <rect x="48" y="364" width="864" height="52" rx="8" fill="#0c1618" stroke="#1c2f33"/>
+    <text x="66" y="386" fill="#eafffb" font-weight="600">3. Keep the report</text>
+    <text x="66" y="404" fill="#7d9a9e" font-size="11">Commands, rules and timing, so a second partial can be re-run identically</text>
+  </g>
+  <rect x="48" y="430" width="420" height="98" rx="9" fill="#0a1113" stroke="#1c2f33"/>
+  <text x="66" y="454" fill="#5f7b7f" font-size="10" font-weight="700" letter-spacing="1.2">REPRODUCE</text>
+  <text x="66" y="478" fill="#8fc4bc" font-family="Consolas, monospace" font-size="10.5">btcrecover -w wallet -a bc1q9h4k… --token</text>
+  <text x="66" y="496" fill="#8fc4bc" font-family="Consolas, monospace" font-size="10.5">list rule3.txt --passwordlist pass.txt</text>
+  <text x="66" y="516" fill="#5f7b7f" font-size="10.5">Copy the full command set →</text>
+  <rect x="492" y="430" width="420" height="98" rx="9" fill="#0a1113" stroke="#1c2f33"/>
+  <text x="510" y="454" fill="#5f7b7f" font-size="10" font-weight="700" letter-spacing="1.2">IF NOT FOUND YET</text>
+  <text x="510" y="478" fill="#cfe6e8" font-size="11.5">Rule pass 4 suggested: capitalisation combos</text>
+  <text x="510" y="498" fill="#cfe6e8" font-size="11.5">+ leetspeak map, 6.2 M candidates</text>
+  <rect x="510" y="508" width="150" height="26" rx="6" fill="#12333a" stroke="#1f5b60"/>
+  <text x="528" y="526" fill="#a7f3ea" font-size="11">Continue run</text>
+  <text x="48" y="550" fill="#5f7b7f" font-size="11">Report: run-12-11-1211/report.txt · nothing left the machine</text>
+</svg>
