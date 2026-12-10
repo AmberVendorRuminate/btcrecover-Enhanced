@@ -1,0 +1,16 @@
+build/
+dist/
+*.spec.bak
+__pycache__/
+*.pyc
+
+# Runtime
+runs/
+*.chk
+*.log
+report.txt
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
