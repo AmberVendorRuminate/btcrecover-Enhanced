@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0a1113"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#1c2f33"/>
+  <rect width="960" height="42" rx="12" fill="#0f191c"/>
+  <rect y="30" width="960" height="12" fill="#0f191c"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#7d9a9e" font-size="13">Recovery wizard — Step 3 of 6 · Wallet &amp; target</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#0f191c" stroke="#1c2f33"/>
+  <g font-size="11">
+    <circle cx="60" cy="98" r="10" fill="#2dd4bf"/><text x="56" y="102" fill="#04201d" font-weight="700">1</text>
+    <text x="78" y="102" fill="#5eead4">Source</text>
+    <circle cx="180" cy="98" r="10" fill="#2dd4bf"/><text x="176" y="102" fill="#04201d" font-weight="700">2</text>
+    <text x="198" y="102" fill="#5eead4">Wallet file</text>
+    <circle cx="310" cy="98" r="10" fill="#2dd4bf"/><text x="306" y="102" fill="#04201d" font-weight="700">3</text>
+    <text x="328" y="102" fill="#eafffb" font-weight="600">Target</text>
+    <circle cx="410" cy="98" r="10" fill="#16333a"/><text x="406" y="102" fill="#7d9a9e">4</text>
+    <text x="428" y="102" fill="#7d9a9e">Words</text>
+    <circle cx="500" cy="98" r="10" fill="#16333a"/><text x="496" y="102" fill="#7d9a9e">5</text>
+    <text x="518" y="102" fill="#7d9a9e">Devices</text>
+    <circle cx="600" cy="98" r="10" fill="#16333a"/><text x="596" y="102" fill="#7d9a9e">6</text>
+    <text x="618" y="102" fill="#7d9a9e">Run</text>
+  </g>
+  <text x="48" y="146" fill="#eafffb" font-size="18" font-weight="700">What are you recovering?</text>
+  <text x="48" y="168" fill="#7d9a9e" font-size="12">Detected from your file: <b>Electrum wallet (encrypted, v4.5)</b>. Change it only if the detection is wrong.</text>
+  <g font-size="12">
+    <rect x="48" y="186" width="420" height="52" rx="8" fill="#12333a" stroke="#1f5b60"/>
+    <circle cx="70" cy="212" r="7" fill="#2dd4bf"/>
+    <text x="88" y="207" fill="#eafffb" font-weight="600">Wallet password</text>
+    <text x="88" y="225" fill="#6f8f93" font-size="11">Encrypted Electrum / Bitcoin Core / MultiBit file</text>
+    <rect x="48" y="246" width="420" height="52" rx="8" fill="#0c1618" stroke="#1c2f33"/>
+    <circle cx="70" cy="272" r="7" fill="#1c2f33"/>
+    <text x="88" y="267" fill="#cfe6e8" font-weight="600">Seed / mnemonic typos</text>
+    <text x="88" y="285" fill="#5f7b7f" font-size="11">Known address, 12–24 words, up to 4 damaged</text>
+    <rect x="48" y="306" width="420" height="52" rx="8" fill="#0c1618" stroke="#1c2f33"/>
+    <circle cx="70" cy="332" r="7" fill="#1c2f33"/>
+    <text x="88" y="327" fill="#cfe6e8" font-weight="600">BIP-38 passphrase</text>
+    <text x="88" y="345" fill="#5f7b7f" font-size="11">Encrypted paper wallet key</text>
+  </g>
+  <rect x="492" y="186" width="420" height="172" rx="9" fill="#0c1618" stroke="#1c2f33"/>
+  <text x="512" y="212" fill="#5f7b7f" font-size="10" font-weight="700" letter-spacing="1.2">TARGET ADDRESS (from history or paper)</text>
+  <rect x="512" y="222" width="380" height="34" rx="7" fill="#0a1113" stroke="#22363b"/>
+  <text x="526" y="244" fill="#cfe6e8" font-family="Consolas, monospace" font-size="11.5">bc1q9h4k…2f7v</text>
+  <text x="512" y="278" fill="#5f7b7f" font-size="10" font-weight="700" letter-spacing="1.2">ADDRESS TYPE</text>
+  <rect x="512" y="288" width="140" height="28" rx="6" fill="#16333a" stroke="#1f5b60"/>
+  <text x="526" y="306" fill="#a7f3ea" font-size="11.5">P2WPKH (native segwit)</text>
+  <text x="512" y="338" fill="#4ade80" font-size="11">✓ checksum ok · seen in your history export</text>
+  <rect x="48" y="378" width="864" height="94" rx="9" fill="#0c1618" stroke="#1c2f33"/>
+  <text x="66" y="402" fill="#5f7b7f" font-size="10" font-weight="700" letter-spacing="1.2">HOW THIS IS USED</text>
+  <text x="66" y="426" fill="#cfe6e8" font-size="11.5">The target address proves a candidate password is correct. It is public data — no keys are sent anywhere.</text>
+  <text x="66" y="448" fill="#7d9a9e" font-size="11.5">If you have no address, the wizard can derive the first 3 addresses from a candidate and show matches later.</text>
+  <text x="66" y="464" fill="#fbbf24" font-size="11">No address and no history? Expect a longer run and a weaker confirmation.</text>
+  <rect x="48" y="484" width="120" height="34" rx="8" fill="#16333a" stroke="#1f5b60"/>
+  <text x="78" y="506" fill="#cfe6e8" font-size="12.5">Back</text>
+  <rect x="180" y="484" width="150" height="34" rx="8" fill="#2dd4bf"/>
+  <text x="212" y="506" fill="#04201d" font-size="12.5" font-weight="700">Continue</text>
+  <text x="700" y="506" fill="#5f7b7f" font-size="11">Detected: Electrum 4.5 · kdf 100 000 rounds</text>
+</svg>
