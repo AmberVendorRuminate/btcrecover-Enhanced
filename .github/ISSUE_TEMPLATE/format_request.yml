@@ -1,0 +1,28 @@
+name: Wallet format request
+description: Ask for a wallet type that is not detected or not parsed
+title: "[Format] "
+labels: ["wallet-format"]
+body:
+  - type: input
+    id: wallet
+    attributes:
+      label: Wallet / application + version
+    validations:
+      required: true
+  - type: input
+    id: header
+    attributes:
+      label: First 16 bytes of the file (hex)
+      description: "certutil -dump file output is fine — public data."
+    validations:
+      required: true
+  - type: input
+    id: kdf
+    attributes:
+      label: KDF / iteration count if known
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything about the format you already know
