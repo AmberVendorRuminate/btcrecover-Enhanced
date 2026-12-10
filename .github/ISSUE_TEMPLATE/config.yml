@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General help
+    url: https://github.com/OWNER/btcrecover-Enhanced/discussions
+    about: "I forgot my password — where do I start questions."
+  - name: Upstream btcrecover
+    url: https://github.com/gurnec/btcrecover/issues
+    about: Engine bugs that reproduce on vanilla 0.17.13.
+  - name: Upstream docs
+    url: https://github.com/gurnec/btcrecover/blob/master/docs/
+    about: Rule and token reference for hand-written runs.
