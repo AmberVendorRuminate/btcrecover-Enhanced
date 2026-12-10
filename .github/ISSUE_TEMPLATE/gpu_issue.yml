@@ -1,0 +1,35 @@
+name: Device / GPU problem
+description: GPU not used, crashes, thermal throttling
+title: "[Device] "
+labels: ["gpu"]
+body:
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU + driver
+    validations:
+      required: true
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: Symptom
+      options: ["GPU not listed", "Crashes on start", "Driver timeout", "Rate collapses", "Temps too high"]
+    validations:
+      required: true
+  - type: textarea
+    id: bench
+    attributes:
+      label: Estimator output for a known run folder (`--estimate`)
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows build
+    validations:
+      required: true
+  - type: input
+    id: watt
+    attributes:
+      label: Power limit set in the vendor panel
